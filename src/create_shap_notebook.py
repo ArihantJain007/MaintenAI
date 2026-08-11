@@ -40,7 +40,7 @@ def generate_shap_notebook():
         markdown_cell(
             """
 # Prompt 4: SHAP Model Explainability
-**Project**: ApplianceGuard AI - Predictive Maintenance & Appliance Health Intelligence
+**Project**: MaintenAI — AI-Powered Predictive Maintenance & Machine Health Intelligence
 
 This notebook explains the saved XGBoost model pipeline at `models/model_pipeline.joblib`.
 It does not retrain, redesign, or overwrite the existing ML pipeline.

@@ -1,12 +1,12 @@
-# ApplianceGuard AI — Predictive Maintenance & Appliance Health Intelligence
+# MaintenAI — AI-Powered Predictive Maintenance & Machine Health Intelligence
 
 ## Project Overview
-**ApplianceGuard AI** is an AI-powered predictive maintenance application designed for home appliances and motor-driven equipment (such as washing machines, dryers, refrigerators, dishwashers, and HVAC compressors). The system evaluates operational sensor telemetry, predicts equipment failure probability, explains predictions using SHAP (SHapley Additive exPlanations), and provides actionable maintenance recommendations via a Streamlit dashboard.
+**MaintenAI** is an AI-powered predictive maintenance application designed for home appliances and motor-driven equipment (such as washing machines, dryers, refrigerators, dishwashers, and HVAC compressors). **Predict machine failures before they happen.** The system evaluates operational sensor telemetry, predicts equipment failure probability, explains predictions using SHAP (SHapley Additive exPlanations), and provides actionable maintenance recommendations via a Streamlit dashboard.
 
 ---
 
 ## Problem Statement
-Unexpected appliance failures lead to costly repairs, operational downtime, and potential safety hazards. Traditional maintenance relies on reactive repairs (fixing after breakdown) or fixed schedule maintenance (servicing regardless of actual wear). **ApplianceGuard AI** transitions maintenance to a **predictive intelligence model**, using sensor readings—such as operating temperatures, rotational speed, torque, and accumulated runtime wear—to flag imminent machine failure before breakdown occurs.
+Unexpected appliance failures lead to costly repairs, operational downtime, and potential safety hazards. Traditional maintenance relies on reactive repairs (fixing after breakdown) or fixed schedule maintenance (servicing regardless of actual wear). **MaintenAI** transitions maintenance to a **predictive intelligence model**, using sensor readings—such as operating temperatures, rotational speed, torque, and accumulated runtime wear—to flag imminent machine failure before breakdown occurs.
 
 ---
 

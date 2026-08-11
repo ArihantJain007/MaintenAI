@@ -23,7 +23,7 @@ def generate_eda_notebook():
         "metadata": {},
         "source": [
             "# Milestone 1: Data Acquisition, Quality Analysis & Exploratory Data Analysis (EDA)\n",
-            "**Project**: ApplianceGuard AI — Predictive Maintenance & Appliance Health Intelligence  \n",
+            "**Project**: MaintenAI — AI-Powered Predictive Maintenance & Machine Health Intelligence  \n",
             "**Dataset**: UCI AI4I 2020 Predictive Maintenance Dataset  \n",
             "**Source**: UCI Machine Learning Repository (Dataset ID 601)  \n",
             "\n",

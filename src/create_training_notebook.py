@@ -22,7 +22,7 @@ def generate_training_notebook():
         "metadata": {},
         "source": [
             "# Milestone 2: Data Preprocessing, Model Training & Evaluation\n",
-            "**Project**: ApplianceGuard AI — Predictive Maintenance & Appliance Health Intelligence  \n",
+            "**Project**: MaintenAI — AI-Powered Predictive Maintenance & Machine Health Intelligence  \n",
             "**Target**: `Machine failure` (0 = Healthy, 1 = Failure)  \n",
             "\n",
             "---\n",

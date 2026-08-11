@@ -1,1 +1,1 @@
-"""ApplianceGuard AI Streamlit dashboard."""
+"""MaintenAI Streamlit dashboard."""

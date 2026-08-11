@@ -1,6 +1,10 @@
-"""Shared constants for the ApplianceGuard AI Streamlit dashboard."""
+"""Shared constants for the MaintenAI Streamlit dashboard."""
 
 import os
+
+APP_NAME = "MaintenAI"
+APP_SUBTITLE = "AI-Powered Predictive Maintenance & Machine Health Intelligence"
+APP_TAGLINE = "Predict machine failures before they happen."
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL_PATH = os.path.join(PROJECT_ROOT, "models", "model_pipeline.joblib")
@@ -66,3 +70,52 @@ EXCLUDED_COLUMNS = [
     "OSF",
     "RNF",
 ]
+
+TYPE_LABELS = {
+    "L": "Low",
+    "M": "Medium",
+    "H": "High",
+}
+
+FEATURE_DISPLAY = {
+    "Type": ("Appliance Type", ""),
+    "Air temperature [K]": ("Air Temperature", "K"),
+    "Process temperature [K]": ("Process Temperature", "K"),
+    "Rotational speed [rpm]": ("Rotational Speed", "rpm"),
+    "Torque [Nm]": ("Torque", "Nm"),
+    "Tool wear [min]": ("Tool Wear", "min"),
+}
+
+RISK_COLORS = {
+    "Low": "#16a34a",
+    "Monitor": "#d97706",
+    "Critical": "#dc2626",
+}
+
+RISK_ICONS = {
+    "Low": "✓",
+    "Monitor": "⚠",
+    "Critical": "✕",
+}
+
+UI_COLORS = {
+    "risk_up": "#dc2626",
+    "risk_down": "#16a34a",
+    "accent": "#2563eb",
+    "muted": "#64748b",
+}
+
+TECH_STACK = [
+    "Python 3.13+",
+    "Pandas & NumPy",
+    "Scikit-learn",
+    "XGBoost",
+    "SHAP",
+    "Streamlit",
+]
+
+GLOBAL_SHAP_REFERENCE = (
+    "Global SHAP analysis is documented in `notebooks/03_shap_explainability.ipynb`. "
+    "Across the holdout sample, Tool wear, Torque, and Process temperature are "
+    "consistently among the strongest transformed-feature contributors."
+)
