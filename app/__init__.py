@@ -1,0 +1,1 @@
+"""ApplianceGuard AI Streamlit dashboard."""
